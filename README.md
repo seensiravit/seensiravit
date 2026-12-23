@@ -12,7 +12,7 @@ With a strong background in competitive programming and industrial data science,
 
 - 🔭 I’m currently a **Part-time Data Scientist** at **AXONS**, working on real-world predictive modeling.
 - 🏆 I am a **Gold Medalist** in **Super AI Engineer Season 5** and a Medalist in the **Thailand Olympiad in Informatics (TOI)**.
-- 🎓 I study **AI & Society** at **NTU**, exploring the technical and ethical frontiers of artificial intelligence.
+- 🎓 I study **Data Science and AI** at **NTU**.
 - 🤝 I'm open to collaborating on Machine Learning project / Hackathons / Kaggle Competitions
 - 🧠 I'm learning ML/AI, Statistics, and Algorithm
 
